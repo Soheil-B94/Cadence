@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="tagline_studio">STUDIO METRONOME</string>
+    <string name="bpm_unit">BPM</string>
+    <string name="time_signature_label">Time Signature</string>
+    <string name="beat_indicators_label">Beat Pattern</string>
+    <string name="beat_hint_tap">Tap any beat to change accent</string>
+    <string name="subdivision_grouping">Grouping</string>
+    <string name="tempo_slider_label">Tempo</string>
+    <string name="tempo_decrease_one">Decrease tempo by 1 BPM</string>
+    <string name="tempo_increase_one">Increase tempo by 1 BPM</string>
+    <string name="tempo_decrease_five">Decrease tempo by 5 BPM</string>
+    <string name="tempo_increase_five">Increase tempo by 5 BPM</string>
+    <string name="action_play">Start metronome</string>
+    <string name="action_pause">Stop metronome</string>
+    <string name="action_tap_tempo">Tap</string>
+    <string name="action_tap_tempo_cd">Tap tempo</string>
+    <string name="sound_profile_label">Click Tone</string>
+    <string name="visual_flash_label">Pulse Glow</string>
+    <string name="camera_flash_label">Camera Flash</string>
+    <string name="camera_flash_unavailable">No camera flash detected on this device</string>
+    <string name="haptic_beat_label">Beat Haptic</string>
+    <string name="status_playing">LIVE PULSE</string>
+    <string name="status_ready">READY</string>
+    <string name="note_quarter_label">Quarter note beat</string>
+    <string name="note_eighth_label">Eighth note beat</string>
+</resources>

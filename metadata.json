@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Precision studio metronome with 2/4, 3/4, 4/4, 5/8, 6/8, and 7/8 time signatures, visual beat indicators, and adjustable tempo control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
